@@ -2,7 +2,10 @@
 #ifndef ECHO_WINDOW_H
 #define ECHO_WINDOW_H
 
+#include <ListView.h>
+#include <Slider.h>
 #include <Window.h>
+#include <Midi.h>
 
 enum
 {
