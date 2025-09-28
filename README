@@ -1,0 +1,10 @@
+This is the source code that accompanies the article 
+"Introduction to MIDI, Part 1" which was originally 
+written for the OpenBeOS newsletter. The source code 
+is placed in the public domain.
+
+To compile EchoDemo, open a Terminal, "cd" to the 
+directory where you extracted the zip file, and type 
+"make". If all goes well, the "obj.x86" subdir now 
+contains the "EchoDemo" executable. Double-click 
+its icon to run the application.
